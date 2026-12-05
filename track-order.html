@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><link rel="icon" type="image/png" href="assets/hastings-ego-logo.png">
+  <title>Track an Order | Hastings Ego</title><meta name="description" content="Look up a Hastings Ego order using your order number and checkout email.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css"><link rel="stylesheet" href="assets/shop-theme.css">
+  <script src="assets/store-config.js" defer></script><script src="assets/layout.js" defer></script><script src="assets/store.js" defer></script>
+</head>
+<body data-page="track">
+  <div class="status-bar" data-store-status role="status">Hastings Ego</div><div data-site-header></div>
+  <main class="page-content">
+    <div class="page-intro"><p class="eyebrow">ORDER UPDATES</p><h1>Track your order</h1><p>Enter the order number and email address used at checkout.</p></div>
+    <form class="contact-card track-form" data-track-order>
+      <label>Order number<input name="order_id" required autocomplete="off" placeholder="Order number"></label>
+      <label>Email address<input name="email" required type="email" autocomplete="email" placeholder="you@example.com"></label>
+      <button class="button" type="submit">Find order</button>
+      <p class="form-message" data-track-message role="status"></p>
+    </form>
+  </main>
+  <div data-side-cart></div><div data-site-footer></div>
+</body>
+</html>

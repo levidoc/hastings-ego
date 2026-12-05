@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><link rel="icon" type="image/png" href="assets/hastings-ego-logo.png"><title>Checkout | Hastings Ego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css"><link rel="stylesheet" href="assets/shop-theme.css"><script src="assets/store-config.js" defer></script><script src="assets/layout.js" defer></script><script src="assets/store.js" defer></script>
+</head>
+<body data-page="checkout">
+  <div class="status-bar" data-store-status role="status">Connecting to the store…</div>
+  <div data-site-header></div>
+  <main class="page-content"><div class="page-intro"><p class="eyebrow">SECURE CHECKOUT</p><h1>Delivery details</h1><p>Your payment will be completed through the store’s configured checkout provider.</p></div>
+    <div class="checkout-layout">
+      <form class="checkout-form" data-checkout-form>
+        <div class="form-grid"><label>First name<input name="first_name" autocomplete="given-name" required></label><label>Last name<input name="last_name" autocomplete="family-name" required></label><label class="full-field">Email<input name="email" type="email" autocomplete="email" required></label><label class="full-field">Street address<input name="street" autocomplete="street-address" required></label><label>City<input name="city" autocomplete="address-level2" required></label><label>Postal code<input name="postal_code" autocomplete="postal-code" required></label><label class="full-field">Phone (optional)<input name="phone" type="tel" autocomplete="tel"></label></div>
+        <button class="button place-order" type="submit">Continue to payment</button>
+        <p class="form-message" data-action-message role="status"></p>
+      </form>
+      <aside class="cart-summary"><h2>Order summary</h2><div data-checkout-items></div><p><span>Subtotal</span><strong data-subtotal>R0</strong></p><p><span>Delivery</span><strong data-delivery>Calculated at checkout</strong></p><p class="summary-total"><span>Total</span><strong data-total>R0</strong></p></aside>
+    </div><div class="error-card" data-page-error hidden></div>
+  </main>
+  <div data-side-cart></div><div data-site-footer></div>
+</body>
+</html>

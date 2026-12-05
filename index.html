@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <link rel="icon" type="image/png" href="assets/hastings-ego-logo.png">
+  <title>Hastings Ego | Clothing for the self-made</title>
+  <meta name="description" content="Shop Hastings Ego clothing and accessories. Made for the self-made.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css">
+  <link rel="stylesheet" href="assets/shop-theme.css">
+  <script src="assets/store-config.js" defer></script>
+  <script src="assets/layout.js" defer></script>
+  <script src="assets/store.js" defer></script>
+</head>
+<body data-page="home">
+  <div class="status-bar" data-store-status role="status">Connecting to the store…</div>
+  <div data-site-header></div>
+  <main>
+    <section class="hero" aria-labelledby="home-title">
+      <div class="hero-copy">
+        <p class="eyebrow">HASTINGS EGO / SOUTH AFRICA</p>
+        <h1 id="home-title">Made for<br><span>the self-made.</span></h1>
+        <p>Everyday pieces with a point of view. Find your next favourite in the Hastings Ego collection.</p>
+        <div class="hero-actions">
+          <a class="button" href="shop.html">Shop the collection <span aria-hidden="true">→</span></a>
+          <a class="hero-story-link" href="about.html">Our story</a>
+        </div>
+        <a class="hero-scroll-link" href="#campaign">Scroll to explore <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="hero-visual">
+        <img src="assets/slide1.jpeg" alt="Hastings Ego crew spending time together outdoors" fetchpriority="high">
+        <figcaption><span>CAMPAIGN 01</span><span>HASTINGS EGO · CURRENT COLLECTION</span></figcaption>
+      </figure>
+    </section>
+    <section class="campaign-gallery" id="campaign" aria-label="Hastings Ego campaign">
+      <figure class="campaign-tile">
+        <img src="assets/slide2.jpeg" alt="Hastings Ego crew sharing a moment" loading="lazy">
+        <figcaption>01 <span>CREW FIRST</span></figcaption>
+      </figure>
+      <figure class="campaign-tile">
+        <img src="assets/slide3.jpeg" alt="Friends wearing Hastings Ego graphic tees" loading="lazy">
+        <figcaption>02 <span>THE LOOK</span></figcaption>
+      </figure>
+      <figure class="campaign-tile">
+        <img src="assets/slide4.jpeg" alt="Hastings Ego style against the lights of the city" loading="lazy">
+        <figcaption>03 <span>AFTER HOURS</span></figcaption>
+      </figure>
+    </section>
+    <section class="section" id="collection" aria-labelledby="collection-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2 id="collection-title">Shop the latest</h2></div>
+        <a class="text-link" href="shop.html">View all products →</a>
+      </div>
+      <div class="product-grid" data-product-list data-limit="4" aria-live="polite">
+        <div class="loading-card">Loading products…</div>
+      </div>
+      <div class="product-template" data-product-template hidden>
+        <article class="product-card">
+          <a class="product-image-link" data-product-link>
+            <div class="product-image"><img data-product-image alt="" loading="lazy"></div>
+          </a>
+          <div class="product-copy">
+            <p class="product-category" data-product-category></p>
+            <a class="product-title" data-product-link><h3 data-product-name></h3></a>
+            <p class="product-price" data-product-price></p>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section class="brand-band">
+      <p class="eyebrow">HASTINGS EGO</p>
+      <h2>Own your story.<br>Wear your ego.</h2>
+      <a class="button button-light" href="shop.html">Explore the shop</a>
+    </section>
+  </main>
+  <div data-side-cart></div>
+  <div data-site-footer></div>
+</body>
+</html>

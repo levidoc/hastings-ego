@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><link rel="icon" type="image/png" href="assets/hastings-ego-logo.png"><title>Shop | Hastings Ego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css"><link rel="stylesheet" href="assets/shop-theme.css"><script src="assets/store-config.js" defer></script><script src="assets/layout.js" defer></script><script src="assets/store.js" defer></script>
+</head>
+<body data-page="shop">
+  <div class="status-bar" data-store-status role="status">Connecting to the store…</div>
+  <div data-site-header></div>
+  <main class="page-content">
+    <div class="page-intro"><p class="eyebrow">HASTINGS EGO / SHOP</p><h1 data-shop-title>Shop all</h1><p>Explore the Hastings Ego collection.</p></div>
+    <div class="shop-toolbar">
+      <form class="shop-search" action="shop.html" method="get" role="search">
+        <input type="search" name="q" placeholder="Search products" aria-label="Search products" data-shop-search>
+        <button type="submit" aria-label="Submit search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg></button>
+      </form>
+      <label for="sort-products">Sort by</label><select id="sort-products" data-sort-products><option value="featured">Featured</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option></select>
+    </div>
+    <div class="product-grid" data-product-list aria-live="polite"><div class="loading-card">Loading products…</div></div>
+    <div class="product-template" data-product-template hidden><article class="product-card"><a class="product-image-link" data-product-link><div class="product-image"><img data-product-image alt="" loading="lazy"></div></a><div class="product-copy"><p class="product-category" data-product-category></p><a class="product-title" data-product-link><h3 data-product-name></h3></a><p class="product-price" data-product-price></p></div></article></div>
+  </main>
+  <div data-side-cart></div><div data-site-footer></div>
+</body>
+</html>

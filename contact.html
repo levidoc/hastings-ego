@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><link rel="icon" type="image/png" href="assets/hastings-ego-logo.png">
+  <title>Contact Hastings Ego</title><meta name="description" content="Contact the Hastings Ego team for order and product support.">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css"><link rel="stylesheet" href="assets/shop-theme.css">
+  <script src="assets/store-config.js" defer></script><script src="assets/layout.js" defer></script><script src="assets/store.js" defer></script><script src="assets/pages.js" defer></script>
+</head>
+<body data-page="content">
+  <div class="status-bar" data-store-status role="status">Hastings Ego</div><div data-site-header></div>
+  <main class="page-content">
+    <div class="page-intro"><p class="eyebrow">WE'RE HERE TO HELP</p><h1>Contact us</h1><p>Questions about an order or product? Send us a message.</p></div>
+    <div class="contact-layout">
+      <section class="contact-card contact-copy">
+        <h2>Get in touch</h2>
+        <p>Email is the quickest way to reach our team.</p>
+        <a class="contact-email" href="mailto:hello@hastings-ego.co.za">hello@hastings-ego.co.za</a>
+        <p class="muted-copy">For order questions, include your order number so we can help faster.</p>
+      </section>
+      <form class="contact-card contact-form" data-contact-form>
+        <h2>Send a message</h2>
+        <label>Your name<input name="name" autocomplete="name" required></label>
+        <label>Email address<input name="email" type="email" autocomplete="email" required></label>
+        <label>Order number <span class="optional">(optional)</span><input name="order" autocomplete="off"></label>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button class="button" type="submit">Open email to send</button>
+        <p class="form-message" data-contact-message role="status"></p>
+        <noscript><p>Use the email link above to contact us.</p></noscript>
+      </form>
+    </div>
+  </main>
+  <div data-side-cart></div><div data-site-footer></div>
+</body>
+</html>

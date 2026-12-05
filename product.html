@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111"><link rel="icon" type="image/png" href="assets/hastings-ego-logo.png"><title>Product | Hastings Ego</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/store.css"><link rel="stylesheet" href="assets/shop-theme.css"><script src="assets/store-config.js" defer></script><script src="assets/layout.js" defer></script><script src="assets/store.js" defer></script>
+</head>
+<body data-page="product">
+  <div class="status-bar" data-store-status role="status">Connecting to the store…</div>
+  <div data-site-header></div>
+  <main class="page-content">
+    <a class="back-link" href="shop.html">← Back to shop</a>
+    <section class="product-detail" data-product-detail>
+      <div class="detail-image"><img data-detail-image alt=""></div>
+      <div class="detail-copy">
+        <p class="eyebrow" data-detail-category></p><h1 data-detail-name></h1><p class="detail-price" data-detail-price></p>
+        <p class="detail-description" data-detail-description></p>
+        <label class="size-label" for="product-size">Size</label><select id="product-size" data-product-size></select>
+        <button class="button add-to-bag" type="button" data-add-to-bag>Add to bag</button>
+        <p class="form-message" data-action-message role="status"></p>
+      </div>
+    </section>
+    <div class="error-card" data-page-error hidden></div>
+  </main>
+  <div data-side-cart></div><div data-site-footer></div>
+</body>
+</html>
