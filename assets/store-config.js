@@ -1,5 +1,5 @@
 window.HASTINGS_EGO_CONFIG = {
-  apiBaseUrl: 'https://embedded.varsitymarket.co.za/store-access/2/',
-  storeId: '2',
-  apiKey: 'vm_live_a3647926bdd4eaaa813dec82c69df8348b4c507b033b261b'
+  apiBaseUrl: 'http://eduvos-studio.varsitymarket.co.za/store-access/12/',
+  storeId: '12',
+  apiKey: 'vm_live_99ae36903d7824e79204a7652bbc9d2cac2284f50d96c461'
 };
